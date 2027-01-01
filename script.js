@@ -48,11 +48,11 @@ let bgmCurrent = "act1";
 let themeStarted = false;
 
 const bgmTracks = {
-  act1: "assets/audio/act1-bgm.mp3",
-  act2: "assets/audio/act2-bgm.mp3",
-  act3: "assets/audio/act3-bgm.mp3",
-  act4: "assets/audio/act4-bgm.mp3",
-  finale: "assets/audio/act4-end-bgm.mp3",
+  act1: "assets/audio/act1-bgm.m4a",
+  act2: "assets/audio/act2-bgm.m4a",
+  act3: "assets/audio/act3-bgm.m4a",
+  act4: "assets/audio/act4-bgm.m4a",
+  finale: "assets/audio/act4-end-bgm.m4a",
 };
 
 function bgmTargetVolume() {
