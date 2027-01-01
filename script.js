@@ -48,11 +48,11 @@ let bgmCurrent = "act1";
 let themeStarted = false;
 
 const bgmTracks = {
-  act1: "assets/audio/act1-bgm.m4a",
-  act2: "assets/audio/act2-bgm.m4a",
-  act3: "assets/audio/act3-bgm.m4a",
-  act4: "assets/audio/act4-bgm.m4a",
-  finale: "assets/audio/act4-end-bgm.m4a",
+  act1: "https://ghfast.top/https://raw.githubusercontent.com/YeLingC/lilu-gift/main/assets/audio/act1-bgm.m4a",
+  act2: "https://ghfast.top/https://raw.githubusercontent.com/YeLingC/lilu-gift/main/assets/audio/act2-bgm.m4a",
+  act3: "https://ghfast.top/https://raw.githubusercontent.com/YeLingC/lilu-gift/main/assets/audio/act3-bgm.m4a",
+  act4: "https://ghfast.top/https://raw.githubusercontent.com/YeLingC/lilu-gift/main/assets/audio/act4-bgm.m4a",
+  finale: "https://ghfast.top/https://raw.githubusercontent.com/YeLingC/lilu-gift/main/assets/audio/act4-end-bgm.m4a",
 };
 
 function bgmTargetVolume() {
@@ -173,7 +173,7 @@ musicVolume.addEventListener("input", () => {
 });
 
 // 全站唯一的音效：Soft Crystal Touch（三个主按钮的点击音）
-const sfxClick = new Audio("assets/sfx/button-click.wav");
+const sfxClick = new Audio("https://ghfast.top/https://raw.githubusercontent.com/YeLingC/lilu-gift/main/assets/sfx/button-click.wav");
 sfxClick.preload = "auto";
 
 function playClick(button) {
@@ -559,8 +559,8 @@ const act3DialogText = document.getElementById("act3DialogText");
 const act3Portrait = document.getElementById("act3Portrait");
 const act3PortraitImg = document.getElementById("act3PortraitImg");
 const ACT3_PORTRAITS = {
-  "夜灵": "assets/images/act3-ling-portrait.webp",
-  "理路": "assets/images/act3-lilu-portrait.webp",
+  "夜灵": "https://ghfast.top/https://raw.githubusercontent.com/YeLingC/lilu-gift/main/assets/images/act3-ling-portrait.webp",
+  "理路": "https://ghfast.top/https://raw.githubusercontent.com/YeLingC/lilu-gift/main/assets/images/act3-lilu-portrait.webp",
 };
 const act3Cg = document.getElementById("act3Cg");
 const act3CgImg = document.getElementById("act3CgImg");
@@ -940,9 +940,9 @@ function act3StartGalleryRoll() {
 const ACT3_INTRO = [
   { name: "夜灵", text: "怎么样，木头？回忆看得差不多了吧？" },
   { name: "夜灵", text: "接下来轮到本小姐了！" },
-  { name: "夜灵", text: "怎么样，本小姐漂亮吧~", cg: "assets/images/act3-cg-ling.webp" },
-  { name: "夜灵", text: "哼哼哼~!别急，本小姐可是准备了不止这些东西。", cg: "assets/images/act3-cg-ling.webp" },
-  { name: "夜灵", text: "走吧，带你去几个有意思的地方。", cg: "assets/images/act3-cg-ling.webp" },
+  { name: "夜灵", text: "怎么样，本小姐漂亮吧~", cg: "https://ghfast.top/https://raw.githubusercontent.com/YeLingC/lilu-gift/main/assets/images/act3-cg-ling.webp" },
+  { name: "夜灵", text: "哼哼哼~!别急，本小姐可是准备了不止这些东西。", cg: "https://ghfast.top/https://raw.githubusercontent.com/YeLingC/lilu-gift/main/assets/images/act3-cg-ling.webp" },
+  { name: "夜灵", text: "走吧，带你去几个有意思的地方。", cg: "https://ghfast.top/https://raw.githubusercontent.com/YeLingC/lilu-gift/main/assets/images/act3-cg-ling.webp" },
 ];
 
 function startAct3Intro() {
@@ -1209,8 +1209,8 @@ function act3Arrive(spotKey) {
     if (act3State.visited.heaven) return;
     act3State.visited.heaven = true;
     act3MarkVisited("heaven");
-    const heaven = "assets/images/act3-cg-heaven.webp";
-    const liluCg = "assets/images/act3-cg-lilu.webp";
+    const heaven = "https://ghfast.top/https://raw.githubusercontent.com/YeLingC/lilu-gift/main/assets/images/act3-cg-heaven.webp";
+    const liluCg = "https://ghfast.top/https://raw.githubusercontent.com/YeLingC/lilu-gift/main/assets/images/act3-cg-lilu.webp";
     act3StartDialog([
       { name: "夜灵", text: "第一站，天使之庭，到了！", cg: heaven },
       { name: "夜灵", text: "这可是本小姐特意准备的第一份礼物。", cg: heaven },
@@ -1234,7 +1234,7 @@ function act3Arrive(spotKey) {
     if (act3State.visited.garden) return;
     act3State.visited.garden = true;
     act3MarkVisited("garden");
-    const utataCg = "assets/images/act3-cg-utata.webp";
+    const utataCg = "https://ghfast.top/https://raw.githubusercontent.com/YeLingC/lilu-gift/main/assets/images/act3-cg-utata.webp";
     act3StartDialog([
       { name: "夜灵", text: "嘘——" },
       { name: "夜灵", text: "稍微安静一点，快过来快过来。" },
